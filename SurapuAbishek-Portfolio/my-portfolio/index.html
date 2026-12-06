@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Surapu Abishek</title>
+  <meta name="description" content="Surapu Abishek — Information Technology student and aspiring software developer building AI-powered applications and practical digital solutions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Decides whether to play the SA intro (once per session, not for reduced motion) -->
+<script>
+  document.documentElement.classList.add('show-intro');
+  
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 13h4"/><path d="M10 17h4"/></symbol>
+</svg>
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ INTRO ============ -->
+<div id="intro" aria-hidden="true">
+  <div class="cam"><div class="mono"><span class="ms">S</span><span class="ma">A</span></div></div>
+  <div class="light"></div>
+  <div class="vignette"></div>
+  <div class="viewfinder"><i></i><i></i><i></i><i></i><span class="vf-label">SA — Monogram</span></div>
+  <div class="intro-cap">
+    <div class="cap-text"></div>
+    <div class="cap-rule"></div>
+  </div>
+  <button class="skip" type="button" id="skip">Skip intro</button>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#home" aria-label="Surapu Abishek, home">SA<span>.</span></a>
+    <div class="nav-right">
+      <nav aria-label="Primary">
+        <ul class="links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <span class="status"><span class="pulse"></span>OPEN TO OPPORTUNITIES</span>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
+  </div>
+</header>
+<div class="menu" id="menu" aria-label="Mobile">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+  <span class="status"><span class="pulse"></span>OPEN TO OPPORTUNITIES</span>
+</div>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true"><div class="hero-bg-track"><span>Surapu Abishek</span><span>·</span><span>Software</span><span>·</span><span>Intelligence</span><span>·</span><span>Surapu Abishek</span><span>·</span><span>Software</span><span>·</span><span>Intelligence</span><span>·</span></div></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow fade-up">Hello, I'm Surapu Abishek</p>
+        <h1 class="hero-title">
+          <span class="line"><span class="w">Building</span> <span class="w">Ideas</span></span>
+          <span class="line"><span class="w">Into</span> <span class="w"><em>Digital</em></span></span>
+          <span class="line"><span class="w">Experiences.</span></span>
+        </h1>
+        <p class="hero-sub fade-up">An Information Technology student passionate about software development, artificial intelligence, and building meaningful digital solutions.</p>
+        <div class="actions fade-up">
+          <a class="btn btn-solid" href="#projects">Explore My Work <svg class="icon"><use href="#i-arrow"/></svg></a>
+          <a class="btn" href="#contact">Let's Connect <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-mark" aria-hidden="true">
+        <div class="hero-mark-inner">
+          <svg class="ring" viewBox="0 0 400 400">
+            <defs><path id="ringPath" d="M200,200 m-182,0 a182,182 0 1,1 364,0 a182,182 0 1,1 -364,0"/></defs>
+            <circle class="rc" cx="200" cy="200" r="158"/>
+            <text><textPath href="#ringPath" textLength="1140" lengthAdjust="spacing">SURAPU ABISHEK · SOFTWARE DEVELOPER · INFORMATION TECHNOLOGY · </textPath></text>
+          </svg>
+          <div class="mark"><span class="s">S</span><span class="a">A</span></div>
+        </div></div>
+    </div>
+    <div class="hero-meta fade-up">
+      <div><div class="meta-label">Currently</div><p>B.Tech Information Technology, Anand Institute of Higher Technology</p></div>
+      <div><div class="meta-label">Focus</div><p>Software development · AI-powered applications</p></div>
+      <a class="scroll-ind" href="#about"><span class="meta-label">Scroll</span><span class="scroll-line"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">About</p>
+      <h2 class="h2">A little about <em>me.</em></h2>
+    </div>
+    <div class="about-grid">
+      <figure class="portrait reveal">
+    <img
+        src="./img/abishek_portfolio_portrait.jpg"
+        alt="Surapu Abishek"
+        class="profile-photo"
+    >
+
+</figure>
+      </figure>
+      <div class="about-body">
+        <p class="lede reveal">I'm Surapu Abishek, an Information Technology student with a strong interest in <em>software development</em>, AI-powered applications, and emerging technologies.</p>
+        <p class="body reveal">I enjoy transforming ideas into practical digital solutions, experimenting with technologies, and continuously improving my technical abilities.</p>
+        <p class="body reveal">My goal is to build software that solves real-world problems through creativity, engineering, and innovation.</p>
+        <dl class="facts reveal">
+          <div class="fact"><dt>Education</dt><dd>B.Tech — Information Technology</dd></div>
+          <div class="fact"><dt>Institution</dt><dd>Anand Institute of Higher Technology</dd></div>
+          <div class="fact"><dt>Batch</dt><dd>2024 — 2028</dd></div>
+          <div class="fact"><dt>Interests</dt><dd>AI, computer vision, gesture interfaces, civic tech</dd></div>
+        </dl>
+        <a class="btn reveal"
+   href="resume/Surapu_Abishek_resume.pdf"
+   download="Surapu_Abishek_resume.pdf">
+
+  <svg class="icon">
+    <use href="#i-file"/>
+  </svg>
+
+  View My Resume
+</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section skills" id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Skills</p>
+      <div>
+        <h2 class="h2">The tools I <em>build</em> with.</h2>
+        <p class="skills-intro">No percentage bars. Each one is listed with where I've used it.</p>
+      </div>
+    </div>
+
+    <div class="skill-group reveal">
+      <div class="group-label"><h3>Programming</h3><p>Four languages</p></div>
+      <ul class="skill-list">
+        <li class="skill"><span class="skill-glyph"></span><span class="skill-name">Python</span><span class="skill-note">KAIZEN · Grocery Planner</span></li>
+        <li class="skill"><span class="skill-glyph"></span><span class="skill-name">Java</span><span class="skill-note">Object-oriented programming</span></li>
+
+        <li class="skill"><span class="skill-glyph"></span><span class="skill-name">CSS</span><span class="skill-note">Layout &amp; interface styling</span></li>
+      </ul>
+    </div>
+    <div class="skill-group reveal">
+      <div class="group-label"><h3>Database</h3><p>Relational data</p></div>
+      <ul class="skill-list">
+        <li class="skill"><span class="skill-glyph"></span><span class="skill-name">MySQL</span><span class="skill-note">Online Examination System</span></li>
+      </ul>
+    </div>
+    <div class="skill-group reveal">
+      <div class="group-label"><h3>Tools</h3><p>Daily workflow</p></div>
+      <ul class="skill-list">
+        <li class="skill"><span class="skill-glyph"></span><span class="skill-name">Visual Studio Code</span><span class="skill-note">Primary editor</span></li>
+        <li class="skill"><span class="skill-glyph"></span><span class="skill-name">Git</span><span class="skill-note">Version control</span></li>
+        <li class="skill"><span class="skill-glyph"></span><span class="skill-name">GitHub</span><span class="skill-note">@surapuabishek</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Selected Work</p>
+      <h2 class="h2">Featured <em>projects.</em></h2>
+    </div>
+
+    <div class="projects">
+      <!-- 01 KAIZEN -->
+      <article class="project">
+        <div class="preview pv-terra">
+          <div class="art">
+            <svg viewBox="0 0 400 300" role="img" aria-label="Hand landmark tracking illustration">
+              <g stroke="rgba(247,243,234,.12)" stroke-width="1">
+                <path d="M0 60H400M0 120H400M0 180H400M0 240H400M80 0V300M160 0V300M240 0V300M320 0V300"/>
+              </g>
+              <text x="22" y="32" class="svg-mono" font-size="8.5" letter-spacing="2" fill="#F7F3EA">HAND · 21 LANDMARKS</text>
+              <text x="22" y="276" class="svg-mono" font-size="8.5" letter-spacing="2" fill="#F7F3EA">GESTURE → CURSOR</text>
+              <g id="hand" transform="translate(14 0)"></g>
+            </svg>
+          </div>
+          <span class="big-num" aria-hidden="true">01</span>
+        </div>
+        <div class="p-info reveal">
+          <div class="p-num"><b>01</b> / 02 — Computer Vision</div>
+          <h3 class="p-title">KAIZEN</h3>
+          <p class="p-sub">Kernel AI with Zero-touch Enabled Navigation</p>
+          <p class="p-desc">An intelligent multimodal laptop interface system that uses hand gestures for touchless computer interaction.</p>
+          <ul class="stack"><li>Python</li><li>OpenCV</li><li>MediaPipe</li><li>PyAutoGUI</li></ul>
+          <div class="p-details" id="d1"><div><p>The camera feed is read with OpenCV, MediaPipe tracks hand landmarks in real time, and PyAutoGUI turns recognised gestures into cursor movement and system actions — so the laptop can be operated without touching it.</p></div></div>
+          <div class="p-actions">
+            <button class="btn btn-sm btn-solid toggle" type="button" aria-expanded="false" aria-controls="d1">View Project <svg class="icon"><use href="#i-plus"/></svg></button>
+            <a class="btn btn-sm" href="https://github.com/surapuabishek" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 Scheme Navigator -->
+      <article class="project">
+        <div class="preview pv-cream">
+          <div class="art">
+            <svg viewBox="0 0 400 300" role="img" aria-label="Eligibility matching illustration">
+              <text x="24" y="34" class="svg-mono" font-size="8.5" letter-spacing="2" fill="#5E5148">CITIZEN PROFILE</text>
+              <text x="236" y="34" class="svg-mono" font-size="8.5" letter-spacing="2" fill="#5E5148">MATCHED SCHEMES</text>
+              <g class="svg-body" font-size="11" fill="#25231F">
+                <rect x="24" y="56" width="120" height="30" fill="#F7F3EA" stroke="rgba(37,35,31,.18)"/><text x="36" y="75">Age</text>
+                <rect x="24" y="98" width="120" height="30" fill="#F7F3EA" stroke="rgba(37,35,31,.18)"/><text x="36" y="117">State</text>
+                <rect x="24" y="140" width="120" height="30" fill="#F7F3EA" stroke="rgba(37,35,31,.18)"/><text x="36" y="159">Income</text>
+                <rect x="24" y="182" width="120" height="30" fill="#F7F3EA" stroke="rgba(37,35,31,.18)"/><text x="36" y="201">Occupation</text>
+              </g>
+              <g fill="#914832"><circle cx="144" cy="71" r="3"/><circle cx="144" cy="113" r="3"/><circle cx="144" cy="155" r="3"/><circle cx="144" cy="197" r="3"/></g>
+              <g fill="none" stroke="#B7654A" stroke-width="1.2">
+                <path d="M144 71 C190 71 190 86 236 86"/>
+                <path d="M144 113 C190 113 190 86 236 86"/>
+                <path d="M144 113 C190 113 190 146 236 146"/>
+                <path d="M144 155 C190 155 190 146 236 146"/>
+                <path d="M144 197 C190 197 190 206 236 206" stroke-dasharray="3 4" stroke="#88776C"/>
+              </g>
+              <g class="svg-body">
+                <rect x="236" y="64" width="140" height="44" fill="#F7F3EA" stroke="#914832"/>
+                <circle cx="254" cy="86" r="7" fill="#914832"/><path d="M250.5 86l2.5 2.5 4.5-5" stroke="#F7F3EA" stroke-width="1.5" fill="none"/>
+                <text x="268" y="83" font-size="10.5" fill="#25231F">Scheme match</text>
+                <text x="268" y="97" font-size="8" class="svg-mono" fill="#914832">ELIGIBLE · 3/3</text>
+                <rect x="236" y="124" width="140" height="44" fill="#F7F3EA" stroke="#914832"/>
+                <circle cx="254" cy="146" r="7" fill="#914832"/><path d="M250.5 146l2.5 2.5 4.5-5" stroke="#F7F3EA" stroke-width="1.5" fill="none"/>
+                <text x="268" y="143" font-size="10.5" fill="#25231F">Scheme match</text>
+                <text x="268" y="157" font-size="8" class="svg-mono" fill="#914832">ELIGIBLE · 4/4</text>
+                <rect x="236" y="184" width="140" height="44" fill="none" stroke="rgba(37,35,31,.25)" stroke-dasharray="3 3"/>
+                <circle cx="254" cy="206" r="7" fill="none" stroke="#88776C"/>
+                <text x="268" y="203" font-size="10.5" fill="#5E5148">Scheme match</text>
+                <text x="268" y="217" font-size="8" class="svg-mono" fill="#5E5148">NOT ELIGIBLE · WHY?</text>
+              </g>
+              <text x="24" y="270" class="svg-display" font-style="italic" font-size="15" fill="#914832">Explainable results, in plain language.</text>
+            </svg>
+          </div>
+          <span class="big-num" aria-hidden="true">02</span>
+        </div>
+        <div class="p-info reveal">
+          <div class="p-num"><b>02</b> / 02 — AI · Civic Tech</div>
+          <h3 class="p-title">Digital Government Scheme Navigator</h3>
+          <p class="p-desc">An AI-powered platform designed to help citizens discover government schemes based on their eligibility and personal circumstances.</p>
+          <ul class="stack"><li>AI eligibility matching</li><li>Explainable results</li><li>Simplified discovery</li></ul>
+          <div class="p-details" id="d2"><div><p>Instead of making citizens search through long scheme documents, the navigator matches their profile against eligibility criteria and explains why each scheme does or doesn't apply.</p></div></div>
+          <div class="p-actions">
+            <button class="btn btn-sm btn-solid toggle" type="button" aria-expanded="false" aria-controls="d2">View Project <svg class="icon"><use href="#i-plus"/></svg></button>
+            <a class="btn btn-sm" href="https://github.com/surapuabishek" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      
+
+<!-- ============ EDUCATION ============ -->
+<section class="section edu" id="education">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Education &amp; Achievements</p>
+      <h2 class="h2">Learning, <em>on record.</em></h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <div class="meta-label"><span>Undergraduate</span><span class="years">2024 — 2028</span></div>
+        <h3 class="degree">B.Tech — <em>Information Technology</em></h3>
+        <p class="school">Anand Institute of Higher Technology</p>
+        <div class="edu-row">
+          <div><div class="meta-label">CGPA</div><div class="cgpa">8.0<small>/ 10</small></div></div>
+          <div class="years">IN PROGRESS</div>
+        </div>
+      </div>
+      <div class="reveal">
+        <ul class="ach-list">
+          <li class="ach"><div><h3>Hackathon participation</h3><p>Events and outcomes</p></div><span class="pending">To be added</span></li>
+          <li class="ach"><div><h3>Technical activities</h3><p>Workshops, clubs, events</p></div><span class="pending">To be added</span></li>
+          <li class="ach"><div><h3>Certifications</h3><p>Courses and credentials</p></div><span class="pending">To be added</span></li>
+          <li class="ach"><div><h3>Academic achievements</h3><p>Awards and recognition</p></div><span class="pending">To be added</span></li>
+        </ul>
+        <p class="note">Only verified entries will appear here.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Experience</p>
+      <h2 class="h2">Where I've <em>worked</em> &amp; built.</h2>
+    </div>
+    <div class="tl-wrap">
+      <p class="tl-aside reveal">A short timeline, growing one project at a time.</p>
+      <ol class="tl">
+        <span class="tl-line" aria-hidden="true"><i></i></span>
+        <li class="tl-item current reveal">
+          <div class="tl-top"><b>Internship</b><span>Dates to be added</span></div>
+          <h3>Technoversatile</h3>
+          <p class="edit">Role and responsibilities will be added here.</p>
+        </li>
+        <li class="tl-item reveal">
+          <div class="tl-top"><b>Projects</b><span>2024 — Present</span></div>
+          <h3>Collaborative <em>technical projects</em></h3>
+          <p>Building KAIZEN, the Digital Government Scheme Navigator, the Smart Budget Grocery Planner and the Online Examination System alongside B.Tech coursework.</p>
+        </li>
+        <li class="tl-item reveal">
+          <div class="tl-top"><b>Hackathons</b><span>Details to be added</span></div>
+          <h3>Hackathon participation</h3>
+          <p class="edit">Event names, teams and outcomes will be added here.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <p class="sec-label reveal">Contact</p>
+    <h2 class="contact-title">
+      <span class="line reveal">Have an idea?</span>
+      <span class="line reveal"><em>Let's</em> build it.</span>
+    </h2>
+    <div class="contact-grid">
+      <ul class="c-links reveal">
+        <li><a class="c-link" href="https://linkedin.com/in/surapu-abishek-b897b83b7/" target="_blank" rel="noopener"><span><small>LinkedIn</small><span class="v">surapu-abishek</span></span><svg class="icon"><use href="#i-arrow"/></svg></a></li>
+        <li><a class="c-link" href="https://github.com/surapuabishek" target="_blank" rel="noopener"><span><small>GitHub</small><span class="v">surapuabishek</span></span><svg class="icon"><use href="#i-arrow"/></svg></a></li>
+        <li><div class="c-link"><span><small>Email</small><span class="v">Reach out on LinkedIn for now</span></span><svg class="icon"><use href="#i-mail"/></svg></div></li>
+      </ul>
+      <form class="form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="field"><label for="cf-name">Your name</label><input id="cf-name" name="name" type="text" autocomplete="name" placeholder="Jane Doe"></div>
+          <div class="field"><label for="cf-email">Your email</label><input id="cf-email" name="email" type="email" autocomplete="email" placeholder="jane@company.com"></div>
+        </div>
+        <div class="field"><label for="cf-msg">Message</label><textarea id="cf-msg" name="message" placeholder="Tell me about the idea, role or project."></textarea></div>
+        <div class="form-foot">
+          <button class="btn btn-ivory" type="submit">Send Message <svg class="icon"><use href="#i-arrow"/></svg></button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-row">
+      <p>Designed &amp; Enjoy learning.</p>
+    
+      <button class="to-top" id="toTop" type="button">
+        Back to top
+        <span class="ringwrap">
+          <svg class="prog" viewBox="0 0 46 46" aria-hidden="true"><circle class="bg" cx="23" cy="23" r="22"/><circle class="fg" id="progRing" cx="23" cy="23" r="22"/></svg>
+          <svg class="icon"><use href="#i-up"/></svg>
+        </span>
+      </button>
+    </div>
+    <div class="foot-mark-wrap" aria-hidden="true"><div class="foot-mark">S<i>A</i></div></div>
+  </div>
+</footer>
+
+<!-- Animation libraries -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<!-- Site behaviour: intro, smooth scroll, nav, reveals, form -->
+<script src="js/main.js"></script>
+</body>
+</html>
